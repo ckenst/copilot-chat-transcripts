@@ -1,5 +1,7 @@
 # Copilot Chat Transcripts
 
-Pulls and converts GitHub CoPilot session files from Visual Studio's local and global workspaces into clean markdown files.
+Premise: Improvement in AI assisted usage will only happen if we can review what we've done before. Unfortunately Copilot chats don't sync across workspaces and get auto-cleaned.
 
-Storing the chats so they won't be deleted.
+Tool: Pulls GitHub CoPilot session files from Visual Studio's local and global workspaces and converts into clean markdown files. Stores them separately to avoid deletion.
+
+See [Roadmap](ROADMAP.md) for future improvements
